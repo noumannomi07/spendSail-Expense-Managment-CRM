@@ -1,0 +1,7 @@
+.btn:focus{
+    outline: none;
+    box-shadow: 0 0 0 0rem rgb(13 110 253 / 0%);
+}
+.world-btn{
+    background-color: aqua;
+}
